@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use kymoFLARE in scientific work, please cite this software release."
+type: software
+title: "kymoFLARE: Interactive flame-front tracking and kymographic analysis"
+authors:
+  - family-names: "Muñoz"
+    given-names: "Roberto"
+version: "0.1-beta"
+date-released: 2026-11-29
+license: MIT
+keywords:
+  - kymograph
+  - flame-front tracking
+  - computer vision
+  - optical measurements

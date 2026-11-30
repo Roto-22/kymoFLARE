@@ -1,0 +1,32 @@
+/* kymoFLARE · Wired-inspired laboratory palette
+   Presentation only: no change to detection, CSV or run manifests. */
+QMainWindow, QDialog, QWidget { background-color:#101225; color:#e9edf9; }
+QGroupBox { border:1px solid #48417a; border-radius:6px; margin-top:15px; padding-top:9px; }
+QGroupBox::title { subcontrol-origin:margin; left:9px; padding:0 5px; color:#b9a3ff; font-weight:600; }
+QPushButton, QToolButton {
+    border:1px solid #5d4e90; border-radius:5px;
+    padding:5px 8px; color:#eaf4ff; background-color:#23213e;
+}
+QPushButton:hover, QToolButton:hover { background-color:#322d59; border-color:#8c77ec; }
+QPushButton:pressed, QToolButton:pressed { background-color:#283f55; border-color:#41d8ed; }
+QPushButton:disabled, QToolButton:disabled { color:#827c99; border-color:#3c3651; }
+QTabWidget::pane { border:1px solid #494075; border-radius:5px; }
+QTabBar::tab { background:#211f3b; color:#b7b8d7; padding:7px 12px;
+               border:1px solid #3f3a64; border-top-left-radius:5px; border-top-right-radius:5px; }
+QTabBar::tab:selected { background:#353059; color:#9cf8ff; border-bottom:2px solid #45d6ed; }
+QTreeWidget, QListWidget, QTableWidget, QTextEdit, QLineEdit, QComboBox,
+QSpinBox, QDoubleSpinBox {
+    background:#171a31; color:#eaf0fe; border:1px solid #4e496f;
+    border-radius:4px; selection-background-color:#3e5485;
+    selection-color:#ffffff;
+}
+QTreeWidget::item:selected, QListWidget::item:selected { background:#303f72; color:#e5fcff; }
+QDockWidget::title { background:#252046; padding:6px; color:#a5ebff; }
+QMenu, QToolTip { background:#1e1b36; color:#f4f0ff; border:1px solid #6e5da3; }
+QMenu::item:selected { background:#39305d; }
+QProgressBar { background:#16192c; color:white; border:1px solid #524778; border-radius:4px; }
+QProgressBar::chunk { background:#48cbe6; }
+QScrollBar:vertical { width:10px; background:#111426; }
+QScrollBar::handle:vertical { background:#514b7a; border-radius:4px; min-height:20px; }
+QScrollBar:horizontal { height:10px; background:#111426; }
+QScrollBar::handle:horizontal { background:#514b7a; border-radius:4px; min-width:20px; }
